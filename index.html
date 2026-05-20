@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taco Quiz 🌮</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background-glow"></div>
+
+  <div class="game-container">
+
+    <div class="header">
+      <h1>🌮 Taco Quiz 🔥</h1>
+      <p>Aprende caducidades y descongelaciones jugando</p>
+    </div>
+
+    <div class="stats">
+      <div class="vidas" id="vidas">❤️❤️❤️</div>
+      <div class="score">
+        Puntos: <span id="score">0</span>
+      </div>
+    </div>
+
+    <div class="quiz-box">
+
+      <h2 id="pregunta">Pregunta aquí</h2>
+
+      <div id="opciones" class="opciones"></div>
+
+      <div id="explicacion" class="explicacion hidden"></div>
+
+      <button id="nextBtn" class="hidden">
+        Siguiente 🌮
+      </button>
+
+    </div>
+
+    <div id="gameOver" class="game-over hidden">
+
+      <h2>💀 GAME OVER 💀</h2>
+
+      <p>Tu puntuación final:</p>
+
+      <h3 id="finalScore">0</h3>
+
+      <button onclick="reiniciarJuego()">
+        Jugar otra vez 🌮
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="preguntas.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
